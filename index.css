@@ -1,0 +1,535 @@
+  
+  
+  *{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+  font-family: "BBH Bogle", sans-serif;
+
+}
+
+.container{
+    height: 100vh;
+    width: 100%;
+    background-image: url(./photo/HOMEPAGE_BANNER_NEW_LAYS.jpg);
+    background-position: center;
+    background-size: cover;
+    z-index: -1;
+    place-items: center;
+    
+     
+}
+.first{
+    
+    width: 100%;
+    /* position: absolute; */
+}
+#knife{
+    height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/PEPSICO_07_TOSTITOS_-6_07671-1.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    position: relative;
+    top: 15px;
+}
+#red{
+        height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/High-Res-Blue-Colorway.jpg);
+    background-position: center;
+    background-size: cover;
+border-radius: 20px;
+position: relative;
+top: 15px;
+}
+#plant{
+         height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/Bee-project-28.jpg);
+    background-position: center;
+    background-size: cover;
+border-radius: 20px;
+position: relative;
+top: 15px;
+}
+#MUST{
+          height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/PEPSICO_04_DORITOS-MOUNTAIN-DEW_-1_04678.jpg);
+    background-position: center;
+    background-size: cover;
+border-radius: 20px;
+position: relative;
+top: 15px;
+}
+
+#CAN{
+              height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/PEPSICO_02_PEPSI-INDIVIDUAL_-1_02170.jpg);
+    background-position: center;
+    background-size: cover;
+border-radius: 20px;
+position: relative;
+top: 15px;
+}
+#roun{
+    height: 150px ;
+    width: 150px;
+    border: 1px solid black;
+    background-image: url(./photo/PEPSICO_07_TOSTITOS_-6_07671-1.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    position: relative;
+    top: 15px;
+}
+
+
+
+.second{
+    height: 130vh;
+    width: 100%;
+}
+#left{
+    height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: #0F440E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #BFDE7D;
+    margin-left: 40px;
+}
+#right{
+        height: 50px;
+    width: 50px;
+    border: 1px solid black;
+    border-radius: 50%;
+    background-color: #0F440E;
+        display: flex;
+    align-items: center;
+    justify-content: center;
+color: #BFDE7D;
+margin-right: 40px;
+}
+
+.third{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    position: sticky;
+    top: 1px;
+    z-index: -1;
+}
+
+#grass{
+    height: 100vh;
+    width: 50%;
+    background-image: url(./photo/GROWING-POSITIVE-CHANGE.avif);
+    background-position: center;
+    background-size: cover;
+}
+#text{
+height: 100vh;
+width: 50%;
+background-color: #0F440E;
+}
+.four{
+    height: 100vh;
+    width: 100%;
+}
+
+.five{
+    height: 130vh;
+    width: 100%;
+    position: absolute;
+    background-color: #3680CE;
+    z-index: 1;
+}
+
+
+.box{
+
+    height: 300px;
+    width: 700px;
+    border: solid 1px black;
+    border-radius: 20px;
+
+
+}
+
+.a{
+    background-image: url(./photo/_P265830.jpg);
+    background-position: center;
+    background-size: cover;
+}
+.b{
+    background-image: url(./photo/Key-Visual-2-Burger-1920x1080.jpg);
+        background-position: center;
+    background-size: cover;
+}
+.c{
+    background-image: url(./photo/giving-tuesday-02.jpg);
+        background-position: center;
+    background-size: cover; 
+}
+.d{
+    background-image: url(./photo/G-ST_KV_V2_Logos.jpg);
+        background-position: center;
+    background-size: cover;
+}
+.e{
+    background-image: url(./photo/NKD-1800x1000_nologo.jpg);
+      background-position: center;
+    background-size: cover;
+}
+
+.f{
+    background-image: url(./photo/A002_E008_0604MG_001_00398275_AlterEgo.jpg);
+      background-position: center;
+    background-size: cover;
+}
+
+li{
+    margin: 25px 0px 0px 0px;
+    font-weight: 900;
+}
+
+@media (max-width: 425px) {
+    
+    body {
+        overflow-x: hidden;
+        margin: 0;
+        padding: 0;
+    }
+    
+    .container {
+        width: 100%;
+        overflow-x: hidden;
+    }
+    
+    nav {
+        width: 100% !important;
+        padding: 15px 10px !important;
+        flex-direction: column !important;
+        gap: 15px;
+        border-radius: 0 !important;
+    }
+    
+    nav img {
+        height: 30px !important;
+        width: auto !important;
+        margin: 0 auto;
+    }
+    
+    nav ul {
+        flex-direction: column !important;
+        margin-left: 0 !important;
+        gap: 10px !important;
+        font-size: 14px !important;
+        top: 0 !important;
+        right: 0 !important;
+        text-align: center;
+        padding: 0;
+    }
+    
+    nav ul li {
+        margin: 5px 0;
+    }
+    
+    nav > div {
+        justify-content: center;
+        gap: 15px !important;
+    }
+    
+    nav > div h3 {
+        font-size: 14px;
+    }
+    
+    nav > div i {
+        margin: 0 5px !important;
+    }
+    
+    .container > div img {
+        width: 100% !important;
+        height: auto !important;
+        margin: 0;
+    }
+    
+    .container img[src="./photo/cooki-icon.png"] {
+        height: 40px !important;
+        width: 40px !important;
+        right: 5px !important;
+        bottom: 20px;
+    }
+    
+    .container > div[style*="place-items"] input {
+        width: 90% !important;
+        padding: 15px 20px !important;
+        font-size: 16px !important;
+        top: 20px !important;
+        margin: 0 auto;
+        display: block;
+    }
+    
+    .first {
+        padding: 20px 10px;
+        overflow-x: hidden;
+    }
+    
+    .first > div {
+        flex-direction: column !important;
+        gap: 15px !important;
+        align-items: flex-start !important;
+        margin: 10px 0;
+    }
+    
+    .first h1 {
+        font-size: 50px !important;
+        margin: 0 !important;
+    }
+    
+    #knife, #red, #plant, #MUST, #CAN, #roun {
+        width: 80px !important;
+        height: 80px !important;
+        margin: 10px 0;
+    }
+    
+    .second {
+        padding: 30px 15px;
+    }
+    
+    .second > div:first-child h1 {
+        font-size: 35px !important;
+    }
+    
+    .second > div:first-child h2 {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+    
+    .second > div:nth-child(2) > div {
+        width: 100% !important;
+        padding: 15px 20px !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+        border-radius: 25px !important;
+    }
+    
+    .second > div:nth-child(2) > div > div {
+        padding: 15px 30px !important;
+    }
+    
+    .second > div:nth-child(2) > div > div h3 {
+        right: 0 !important;
+        font-size: 14px;
+    }
+    
+    .second > div:nth-child(3) {
+        flex-direction: column !important;
+        gap: 20px !important;
+        padding: 20px 0;
+    }
+    
+    .second > div:nth-child(3) img {
+        width: 90% !important;
+        height: auto !important;
+        margin: 0 auto;
+    }
+    
+    #left, #right {
+        width: 40px !important;
+        height: 40px !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+    }
+    
+    .second button {
+        padding: 15px 30px !important;
+        font-size: 14px !important;
+    }
+    
+    .third {
+        padding: 30px 15px;
+        position: relative;
+    }
+    
+    #grass {
+        width: 100%;
+        height: auto;
+    }
+    
+    #text {
+        width: 100%;
+        position: relative;
+    }
+    
+    #text > div:first-child {
+        margin: 20px 15px !important;
+        font-size: 20px !important;
+    }
+    
+    #text > div:first-child h1 {
+        font-size: 24px;
+        margin: 5px 0;
+    }
+    
+    #text > div:nth-child(2) {
+        margin: 30px 15px !important;
+        font-size: 14px !important;
+    }
+    
+    #text > div:nth-child(2) h3 {
+        line-height: 1.5;
+    }
+    
+    #text button {
+        margin: 20px 15px !important;
+        padding: 15px 25px !important;
+        font-size: 14px !important;
+    }
+    
+    .four {
+        width: 100%;
+        overflow: hidden;
+    }
+    
+    .four video {
+        width: 100% !important;
+        height: auto !important;
+    }
+    
+    .five {
+        padding: 30px 15px;
+    }
+    
+    .five > div:first-child {
+        margin: 30px 15px !important;
+    }
+    
+    .five > div:first-child h1 {
+        font-size: 24px;
+    }
+    
+    .five > div:nth-child(2) {
+        flex-direction: column !important;
+        margin-left: 15px !important;
+        align-items: flex-start !important;
+    }
+    
+    .five > div:nth-child(2) h1:first-child {
+        font-size: 40px !important;
+    }
+    
+    .five > div:nth-child(2) h1:last-child {
+        font-size: 30px !important;
+        margin-left: 0 !important;
+        margin-top: 10px;
+    }
+    
+    .five > div:nth-child(3) {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px !important;
+        margin: 20px 15px !important;
+        width: auto !important;
+    }
+    
+    .box {
+        width: 100%;
+        height: 200px;
+        margin: 0 !important;
+    }
+    
+    .box.a {
+        margin-left: 0 !important;
+    }
+    
+    .five > div:nth-child(4) {
+        flex-direction: column !important;
+        gap: 15px !important;
+        font-size: 16px !important;
+        margin: 20px 15px !important;
+    }
+    
+    .five > div:nth-child(4) h3 {
+        left: 0 !important;
+        position: static !important;
+    }
+    
+    .five > div:nth-child(5) {
+        margin: 30px 15px !important;
+        justify-content: center !important;
+    }
+    
+    .five > div:nth-child(6) {
+        height: auto !important;
+        padding: 20px 0;
+    }
+    
+    .five > div:nth-child(6) marquee h1 {
+        font-size: 35px !important;
+    }
+    
+    footer {
+        height: auto !important;
+        width: 100% !important;
+        position: relative !important;
+        padding: 30px 15px 100px !important;
+    }
+    
+    footer > div:first-child {
+        flex-direction: column !important;
+        gap: 20px;
+    }
+    
+    footer > div:first-child > div {
+        width: 100% !important;
+        margin: 15px 0 !important;
+    }
+    
+    footer > div:first-child > div img {
+        height: 60px !important;
+        width: auto !important;
+        display: block;
+    }
+    
+    footer > div:first-child > div ul {
+        left: 0 !important;
+        padding: 0;
+        font-size: 13px !important;
+    }
+    
+    footer > div:first-child > div ul li {
+        margin: 8px 0;
+    }
+    
+    footer > div:last-child {
+        position: relative !important;
+        bottom: auto !important;
+        flex-wrap: wrap !important;
+        margin: 20px 0 !important;
+        gap: 10px !important;
+        justify-content: center;
+    }
+    
+    footer > div:last-child p {
+        margin: 5px !important;
+        font-size: 11px !important;
+    }
+    
+    footer > div:last-child i {
+        margin: 5px;
+    }
+}
